@@ -6,8 +6,7 @@ import 'package:intl/intl.dart';
 class EntryScreen extends StatefulWidget {
   
   final Entry entry;
-
-  const EntryScreen({super.key, required this.entry});
+  EntryScreen({super.key, required this.entry});
   @override
   State<EntryScreen> createState() => _EntryScreenState();
 }

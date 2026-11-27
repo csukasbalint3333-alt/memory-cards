@@ -8,7 +8,6 @@ import '../screens/entry_screen.dart';
 class EntryCard extends StatelessWidget {
   Entry entry;
   Future<void> Function() edit;
-
   EntryCard({super.key, required this.entry, required this.edit});
 
   Color _tagColor(String tag) {
